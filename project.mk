@@ -44,7 +44,7 @@ ROMEXT  := gbc
 # "Sensible defaults" are included
 
 # Disable automatic `nop` after `halt`
-ASFLAGS += -h
+ASFLAGS +=
 
 # Export all labels
 # This means they must all have unique names, but they will all show up in the .sym and .map files
